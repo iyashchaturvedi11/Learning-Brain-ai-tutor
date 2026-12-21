@@ -1,4 +1,4 @@
-# TutorAI — Notes, Assignments & a Llama RAG Teaching Assistant
+# Learnings Brain TutorAI — Notes, Assignments & a Llama RAG Teaching Assistant
 
 A full-stack tutoring platform: a teacher uploads lecture notes and posts
 assignments; students browse those notes and ask an AI tutor questions that
